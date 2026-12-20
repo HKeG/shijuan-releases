@@ -1,0 +1,1 @@
+{"release":{"bytes":74664520,"notes":"支持打开拾卷时检查更新，确认后自动下载、校验并原位升级。\n在「偏好与数据」里可以手动检查，或关闭启动检查。","platform":"windows-x64","product":"Shijuan.Desktop.Personal","schema":1,"sha256":"11a68c5ea9b4af1677a2caca9a59876fb2e8b7c609cc534e8a3b892ca477d7f8","version":"2.4.0"},"signature":"MTYYfvVPJIan8+nbge4WrQW4ktGu2Bu3L4/eXBHiY/5if1qj6qEt7wiYrDtsR3affRYPUGLQkiFF6ToQwwElCA=="}
